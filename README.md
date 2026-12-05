@@ -427,6 +427,7 @@ Each skill is rated on three dimensions:
 | [lifesciences-research](https://github.com/donbr/lifesciences-research) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/donbr/lifesciences-research?style=flat-square) | AI Agent wrappers for Life Sciences APIs (Open Targets, ChEMBL, UniProt). Accelerating drug discovery with Model Context Protocol (MCP) and FastMCP. |
 | [fhir-dsl](https://github.com/awbx/fhir-dsl) | MCP Server | ⭐ C | 🔴 Stale | ![](https://img.shields.io/github/stars/awbx/fhir-dsl?style=flat-square) | The TypeScript FHIR toolchain — typed query builder, code generator, FHIRPath, validators with invariants, SMART v2, terminology, and an MCP server |
 | [evidence-mcp](https://github.com/forever-healthy/evidence-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/forever-healthy/evidence-mcp?style=flat-square) | Power tools for AI agents to improve and speed up medical literature research: a self-building local library of sources, decider-based claim verification, and optimized access to PubMed, ClinicalTr... |
+| [opentargets-mcp](https://github.com/nickzren/opentargets-mcp) | MCP Server | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/nickzren/opentargets-mcp?style=flat-square) | MCP server for Open Targets data |
 
 **[→ More MCP servers](categories/mcp-servers.md)**
 
