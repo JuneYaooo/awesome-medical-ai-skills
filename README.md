@@ -428,6 +428,7 @@ Each skill is rated on three dimensions:
 | [fhir-dsl](https://github.com/awbx/fhir-dsl) | MCP Server | ⭐ C | 🔴 Stale | ![](https://img.shields.io/github/stars/awbx/fhir-dsl?style=flat-square) | The TypeScript FHIR toolchain — typed query builder, code generator, FHIRPath, validators with invariants, SMART v2, terminology, and an MCP server |
 | [evidence-mcp](https://github.com/forever-healthy/evidence-mcp) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/forever-healthy/evidence-mcp?style=flat-square) | Power tools for AI agents to improve and speed up medical literature research: a self-building local library of sources, decider-based claim verification, and optimized access to PubMed, ClinicalTr... |
 | [opentargets-mcp](https://github.com/nickzren/opentargets-mcp) | MCP Server | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/nickzren/opentargets-mcp?style=flat-square) | MCP server for Open Targets data |
+| [OwnHealth](https://github.com/GeiserX/OwnHealth) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeiserX/OwnHealth?style=flat-square) | The health data layer you own: labs, records, wearables and genome in one self-hosted store, with a web dashboard and an MCP server for your own agent. |
 
 **[→ More MCP servers](categories/mcp-servers.md)**
 
