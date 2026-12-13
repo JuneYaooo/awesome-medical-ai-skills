@@ -487,6 +487,7 @@ Each skill is rated on three dimensions:
 | [motif](https://github.com/jvogan/motif) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jvogan/motif?style=flat-square) | AI-native molecular biology workbench. Ask your AI agent for a DNA, RNA, or protein analysis and it opens as a live workspace you can explore, annotate, and edit. Works in Claude Science and Codex. |
 | [BioSuite-Ultra](https://github.com/sahandtkod-byte/BioSuite-Ultra) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/sahandtkod-byte/BioSuite-Ultra?style=flat-square) | Pure-Python bioinformatics: sequence, genomics, cloning, CRISPR, expression, GWAS and more. One reviewed 341-capability catalog for humans (CLI, GUI, Python, REST) and AI agents (MCP, /agent/v1). O... |
 | [CAB-aiSkills](https://github.com/stjudecab/CAB-aiSkills) | Cursor | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/stjudecab/CAB-aiSkills?style=flat-square) | Bioinformatics-focused AI agent skills for Cursor, Codex, Biomni, and related tools, covering best practices in genetics, genomics, transcriptomics, epigenetics, and computational biology. |
+| [genome-atlas-skill](https://github.com/DayuGuo/genome-atlas-skill) | Claude Code | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/DayuGuo/genome-atlas-skill?style=flat-square) | Audited, reproducible analysis of consumer genotyping-array data into a bilingual HTML report; an agent skill for Claude Code / Codex |
 
 **[→ More research skills](categories/research.md)**
 
