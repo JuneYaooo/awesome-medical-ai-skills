@@ -715,6 +715,7 @@ Each skill is rated on three dimensions:
 | [Awesome-LLM-Agents-Scientific-Discovery](https://github.com/zjlrock777/Awesome-LLM-Agents-Scientific-Discovery) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/zjlrock777/Awesome-LLM-Agents-Scientific-Discovery?style=flat-square) | A curated list of LLM powered AI Agents in Biomedical Research. Medical Image Analysis, Multi-omics Genomics Analysis, Biomedical Scientific Discoveries... |
 | [Awesome-TCM-LLM](https://github.com/tyang816/Awesome-TCM-LLM) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/tyang816/Awesome-TCM-LLM?style=flat-square) | Open-source Traditional Chinese Medical Large Language Models. （开源中文医疗大模型合集） |
 | [Awesome-World-Models-for-Healthcare](https://github.com/chengwang96/Awesome-World-Models-for-Healthcare) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/chengwang96/Awesome-World-Models-for-Healthcare?style=flat-square) | A rigorously curated list of medical world models, patient digital twins, counterfactual simulators, and intervention planning systems. |
+| [awesome-diffusion-reviews](https://github.com/XiaZhengmi/awesome-diffusion-reviews) | — | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/XiaZhengmi/awesome-diffusion-reviews?style=flat-square) | 扩散模型相关综述论文与学习资料的系统整理，涵盖基础理论、算法演化与最新研究方向。#扩散模型 #稳定扩散 #潜在扩散模型 #去噪扩散模型 #生成模型 #深度学习 #机器学习 #计算机视觉 #神经网络 #科研 #综述 #入门教程 #医学人工智能 #医疗AI #医学影像 #视网膜影像 #糖尿病视网膜病变 #图像生成 #PyTorch项目 #开源项目 #GitHub项目 #人工智能学习 #AI算法 ... |
 
 ---
 
