@@ -491,6 +491,7 @@ Each skill is rated on three dimensions:
 | [genome-atlas-skill](https://github.com/DayuGuo/genome-atlas-skill) | Claude Code | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/DayuGuo/genome-atlas-skill?style=flat-square) | Audited, reproducible analysis of consumer genotyping-array data into a bilingual HTML report; an agent skill for Claude Code / Codex |
 | [scientific-agent-skills](https://github.com/blackghost030222/scientific-agent-skills) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/blackghost030222/scientific-agent-skills?style=flat-square) | Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics. |
 | [variant-analysis-evo2](https://github.com/GeneralSubhra/variant-analysis-evo2) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeneralSubhra/variant-analysis-evo2?style=flat-square) | AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with a... |
+| [GenomixAI](https://github.com/GeneralSubhra/GenomixAI) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeneralSubhra/GenomixAI?style=flat-square) | AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with a... |
 
 **[→ More research skills](categories/research.md)**
 
