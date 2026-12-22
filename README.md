@@ -200,6 +200,7 @@ Each skill is rated on three dimensions:
 | [MD2SKILL](https://github.com/dromlakhani/MD2SKILL) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/dromlakhani/MD2SKILL?style=flat-square) | Convert your MD to Skill.MD — AI-powered clinical decision support skills from medical guidelines |
 | [cps-skills](https://github.com/htlin222/cps-skills) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/htlin222/cps-skills?style=flat-square) | Claude Code skill for multi-persona Bayesian diagnostic reasoning using NEJM Clinical Problem-Solving format with likelihood ratios, evidence-based medicine, and medical AI education |
 | [dyz-med-paper-skills](https://github.com/duyunzhoudyz/dyz-med-paper-skills) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/duyunzhoudyz/dyz-med-paper-skills?style=flat-square) | 医学论文写作与科研助手：面向中国医生和医学研究生的 32 个 Agent Skills，适用于 Claude Code、Codex，覆盖选题、PubMed 文献检索、中英写作、选刊投稿与审稿修回。Medical writing & research skills. |
+| [liteOdyssey-public](https://github.com/minhha0510/liteOdyssey-public) | Claude Code | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/minhha0510/liteOdyssey-public?style=flat-square) | AI agent for rare disease diagnosis (Claude Code & Codex plugin): readable clinical reasoning policy, HPO phenotype tools, and benchmarks. |
 ## Medical MCP Servers
 
 > Model Context Protocol servers providing structured access to medical databases and healthcare APIs.
