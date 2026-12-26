@@ -431,6 +431,7 @@ Each skill is rated on three dimensions:
 | [opentargets-mcp](https://github.com/nickzren/opentargets-mcp) | MCP Server | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/nickzren/opentargets-mcp?style=flat-square) | MCP server for Open Targets data |
 | [OwnHealth](https://github.com/GeiserX/OwnHealth) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeiserX/OwnHealth?style=flat-square) | The health data layer you own: labs, records, wearables and genome in one self-hosted store, with a web dashboard and an MCP server for your own agent. |
 | [obsidian-molbio](https://github.com/jvogan/obsidian-molbio) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jvogan/obsidian-molbio?style=flat-square) | Open-source molecular biology workbench plugin for Obsidian. Plasmid maps, cloning, primers, MSA, lab notebook, and inventory as plain Markdown notes for you and your AI agents, with an MCP server. |
+| [MartLLM](https://github.com/AL-Global-Org/martllm-mcp-local) | MCP Server | ⭐⭐ B- | 🟢 Active | ![](https://img.shields.io/github/stars/AL-Global-Org/martllm-mcp-local?style=flat-square) | Priced image, video, music and speech generation on one prepaid key, quoting a cost ceiling per call before it runs. |
 
 **[→ More MCP servers](categories/mcp-servers.md)**
 
