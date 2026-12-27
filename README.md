@@ -431,6 +431,7 @@ Each skill is rated on three dimensions:
 | [opentargets-mcp](https://github.com/nickzren/opentargets-mcp) | MCP Server | ⭐ C | 🟡 Moderate | ![](https://img.shields.io/github/stars/nickzren/opentargets-mcp?style=flat-square) | MCP server for Open Targets data |
 | [OwnHealth](https://github.com/GeiserX/OwnHealth) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeiserX/OwnHealth?style=flat-square) | The health data layer you own: labs, records, wearables and genome in one self-hosted store, with a web dashboard and an MCP server for your own agent. |
 | [obsidian-molbio](https://github.com/jvogan/obsidian-molbio) | MCP Server | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/jvogan/obsidian-molbio?style=flat-square) | Open-source molecular biology workbench plugin for Obsidian. Plasmid maps, cloning, primers, MSA, lab notebook, and inventory as plain Markdown notes for you and your AI agents, with an MCP server. |
+| [pyEuropePMC](https://github.com/JonasHeinickeBio/pyEuropePMC) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/JonasHeinickeBio/pyEuropePMC?style=flat-square) | Python Wrapper Class for Europe PMC API to search and retrieve scientfic literature |
 
 **[→ More MCP servers](categories/mcp-servers.md)**
 
@@ -493,6 +494,8 @@ Each skill is rated on three dimensions:
 | [scientific-agent-skills](https://github.com/blackghost030222/scientific-agent-skills) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/blackghost030222/scientific-agent-skills?style=flat-square) | Library of scientific research agent skills covering bioinformatics, genomics, drug discovery, computational biology, and chemoinformatics. |
 | [variant-analysis-evo2](https://github.com/GeneralSubhra/variant-analysis-evo2) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeneralSubhra/variant-analysis-evo2?style=flat-square) | AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with a... |
 | [GenomixAI](https://github.com/GeneralSubhra/GenomixAI) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeneralSubhra/GenomixAI?style=flat-square) | AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with a... |
+| [LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-?style=flat-square) | More than 1,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the BioKernel runtime |
+| [LibreGene](https://github.com/dl-li/LibreGene) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/dl-li/LibreGene?style=flat-square) | An open-source, agent-ready plasmid editor. |
 
 **[→ More research skills](categories/research.md)**
 
@@ -578,6 +581,7 @@ Each skill is rated on three dimensions:
 | **Other** | | | | |
 | [soft-pillow](https://clawskills.sh/skills/kivs-soft-pillow) | OpenClaw | ⭐ C | 🟡 Moderate | Sleep data and dream history queries. |
 | [eightctl](https://clawskills.sh/skills/steipete-eightctl) | OpenClaw | ⭐⭐ B | 🟡 Moderate | Control Eight Sleep pods — temperature, alarms, schedules. |
+| [syntropy-health](https://github.com/EnriqueNeyra/syntropy-health) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/EnriqueNeyra/syntropy-health?style=flat-square) | Self-hosted personal health record. Your medical records from MyChart and other patient portals, Apple Health, Oura, WHOOP and Garmin in one place. |
 | [anthrovision-telegram-body-scan](https://clawskills.sh/skills/dr2101-anthrovision-telegram-body-scan) | OpenClaw | ⭐ C | 🟡 Moderate | Body measurement scan via Telegram. |
 | [awesome-health-stack](https://github.com/maccman/awesome-health-stack) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/maccman/awesome-health-stack?style=flat-square) | Places I've found to get health data without going through a doctor first. |
 
