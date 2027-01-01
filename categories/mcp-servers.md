@@ -73,6 +73,18 @@ Map clinical terminology to OMOP concepts.
 - **Demo**: [omapper.org](https://omapper.org)
 - **Paper**: [arXiv:2509.03828](https://arxiv.org/abs/2509.03828)
 
+### [MartLLM](https://github.com/AL-Global-Org/martllm-mcp-local) ⭐⭐ B-
+
+Priced image, video, music and speech generation through one prepaid key.
+
+- **Install**: `npx github:AL-Global-Org/martllm-mcp-local` (stdio) or the hosted `https://api.martllm.com/mcp`
+- **Features**:
+  - `quote` returns `cost_usd` and `max_cost_usd` before anything runs, and `max_cost` refuses an overspend
+  - `list_models` and `get_model` work with no key, so the catalogue can be browsed before paying
+  - MIT source; the pricing tools on `/mcp/public` are read-only
+- **Useful for**: patient-education visuals, conference figures, lecture audio, explainer clips
+- **Limitations**: media only, no clinical data or FHIR; a marketplace in front of third-party sellers, so a request is forwarded to one and the model is not MartLLM's; prepaid with no free credit; contains no patient data handling beyond what you put in a prompt
+
 ## Tier 3: Literature & Research Servers
 
 ### [mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) ⭐⭐ B
