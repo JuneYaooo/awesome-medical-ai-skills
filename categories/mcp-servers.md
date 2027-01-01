@@ -39,6 +39,14 @@ Zero-config local MCP server — no API keys needed.
   - `search-pediatric-drugs` — Pediatric dosing
 - **Key Strengths**: Zero config, strong pediatric focus, 100% local
 
+### [OpiCalc MCP](https://github.com/jjingofarouk/opicalc-mcp)
+
+A local stdio MCP server for the OpiCalc Clinical & Drug API. It provides drug reference search, interaction checks, medication-list screening, calculator discovery and computation, and guideline search.
+
+- **Install**: `npm install -g https://github.com/jjingofarouk/opicalc-mcp/releases/download/v1.0.1/jjingofaroukk-opicalc-mcp-1.0.1.tgz`
+- **Requires**: An OpiCalc API key. Sandbox access is free with limits; some endpoints require a paid plan.
+- **Limitations**: Keep the key in the local client configuration. Calculator outputs include source context and limitations and require appropriate clinical review.
+
 ## Tier 2: Healthcare Infrastructure Servers
 
 ### [WSO2 FHIR MCP](https://github.com/wso2/fhir-mcp-server) ⭐⭐⭐ A-
