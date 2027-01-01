@@ -496,6 +496,7 @@ Each skill is rated on three dimensions:
 | [GenomixAI](https://github.com/GeneralSubhra/GenomixAI) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/GeneralSubhra/GenomixAI?style=flat-square) | AI agent for DNA variant effect prediction. Enter a single-nucleotide variant and a Google ADK + Gemini agent combines Evo2, ClinVar, Ensembl VEP, AlphaFold and AlphaMissense into one report with a... |
 | [LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-?style=flat-square) | More than 1,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the BioKernel runtime |
 | [LibreGene](https://github.com/dl-li/LibreGene) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/dl-li/LibreGene?style=flat-square) | An open-source, agent-ready plasmid editor. |
+| [awesome-cancer-variant-resources](https://github.com/seandavi/awesome-cancer-variant-resources) | — | ⭐ C | 🟢 Active | ![](https://img.shields.io/github/stars/seandavi/awesome-cancer-variant-resources?style=flat-square) | A community-maintained repository of cancer clinical knowledge bases and databases focused on cancer variants. |
 
 **[→ More research skills](categories/research.md)**
 
